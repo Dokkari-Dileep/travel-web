@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style2.css">
+    <script src="script2.js"></script>
+    <title>TRAVEL website</title>
+</head>
+
+<body>
+
+    <section class="join" id="join">
+        <form action="join.form" method="post" class="join-form" onsubmit="showAlert(event)">
+
+            <center>
+                <h1 class="join-heading-title">BOOK YOUR ADVENTURE!</h1>
+            </center>
+            <div class="grid">
+                <div class="inputJoin">
+                    <span>NAME :</span><br>
+                    <input type="text" placeholder="ENTER TOUR NAME" name="name" required>
+                </div>
+                <div class="inputJoin">
+                    <span>EMAIL :</span><br>
+                    <input type="text" placeholder="ENTER TOUR EMAIL ID" name="email" required>
+                </div>
+                <div class="inputJoin">
+                    <span>PHONE :</span><br>
+                    <input type="number" placeholder="ENTER TOUR PH NUMBER" name="phone" required>
+                </div>
+                <div class="inputJoin">
+                    <span>AGE :</span><br>
+                    <input type="number" placeholder="ENTER YOUR AGE" name="age" required>
+                </div>
+                <div class="inputJoin">
+                    <span>HOW MANY :</span><br>
+                    <input type="number" placeholder="ENTER TOUR NUMBER" name="guest" required>
+                </div>
+                <div class="inputJoin">
+                    <span>WHICH ADVENTURE</span><br>
+                    <input type="text" placeholder="ENTERBBYOUR ADVENTURE EVENT" name="event" required>
+                </div>
+                <div class="inputJoin">
+                    <span>ENTER YOUR JOURNEY TIME</span><br>
+                    <input type="date" name="date">
+                </div>
+            </div>
+            <input type="submit" value="submit" class="bton1" name="send">
+            <button class="bton1"><a href="/home.html">Back Home</a></button>
+
+
+        </form>
+    </section>
+</body>
+
+</html>

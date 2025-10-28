@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+
+</head>
+
+<body>
+
+    <section class="booking">
+        <center>
+            <h1 class="heading-title">BOOK YOUR TRIP!</h1>
+        </center>
+        <form action="book_form.php" onsubmit="showAlert(event)" method="post" class="book-form">
+            <div class="flex">
+                <div class="inputBox">
+                    <span>NAME :</span>
+                    <input type="text" placeholder="ENTER TOUR NAME" name="name" required>
+                </div>
+                <div class="inputBox">
+                    <span>EMAIL :</span>
+                    <input type="text" placeholder="ENTER TOUR EMAIL ID" name="email" required>
+                </div>
+                <div class="inputBox">
+                    <span>PHONE :</span>
+                    <input type="number" placeholder="ENTER TOUR PH NUMBER" name="phone" required>
+                </div>
+                <div class="inputBox">
+                    <span>AGE :</span>
+                    <input type="number" placeholder="ENTER YOUR AGE" name="age" required>
+                </div>
+                <div class="inputBox">
+                    <span>OCCUPATION :</span>
+                    <input type="text" placeholder="ENTER TOUR OCCUPATION" name="occupation">
+                </div>
+                <div class="inputBox">
+                    <span>ADDRESS :</span>
+                    <input type="text" placeholder="ENTER TOUR ADDRESS" name="address">
+                </div>
+                <div class="inputBox">
+                    <span>WHERE TO :</span>
+                    <input type="text" placeholder="ENTER TOUR VISIT" name="location" required>
+                </div>
+                <div class="inputBox">
+                    <span>HOW MANY :</span>
+                    <input type="number" placeholder="ENTER TOUR NUMBER" name="guest" required>
+                </div>
+                <div class="inputBox">
+                    <span>ARRIVALS :</span>
+                    <input type="datE" name="arrivals" required>
+                </div>
+                <div class="inputBox">
+                    <span>LEAVING :</span>
+                    <input type="date" name="leaving" required>
+                </div>
+            </div>
+            <!-- <input type="submit" value="submit" id="bton" name="send"> -->
+            <button class="sbmit">Submit</button>
+            <button class="back-home"><a href="/home.html">Back to Home</a></button>
+        </form>
+    </section>
+</body>
+
+</html>
